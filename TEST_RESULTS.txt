@@ -1,0 +1,14 @@
+Compilation: PASSED (javac)
+Automated service tests: PASSED
+
+PASS: book creation
+PASS: issue decreases stock
+PASS: active loan count
+PASS: return restores stock
+PASS: loan closed
+PASS: book update
+PASS: duplicate ID rejected
+PASS: invalid email rejected
+PASS: out-of-stock issue rejected
+PASS: data persistence
+ALL TESTS PASSED
